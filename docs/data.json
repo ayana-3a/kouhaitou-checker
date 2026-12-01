@@ -30834,8 +30834,8 @@
    "sector": "不動産業",
    "market": "スタンダード（内国株式）",
    "is_etf": false,
-   "price": 865.0,
-   "yield": 4.39,
+   "price": 862.0,
+   "yield": 4.41,
    "pbr": 1.08,
    "per": 8.1,
    "roe": 13.5,
@@ -30847,8 +30847,8 @@
    "checks": {
     "yield": {
      "status": "ok",
-     "value": 4.39,
-     "text": "4.39%"
+     "value": 4.41,
+     "text": "4.41%"
     },
     "op_margin": {
      "status": "ok",
@@ -552766,5 +552766,5 @@
    "error": "データ取得失敗"
   }
  ],
- "prices_updated_at": "2026-12-02 01:43"
+ "prices_updated_at": "2026-12-02 06:41"
 }
